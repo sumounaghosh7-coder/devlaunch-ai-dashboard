@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="DevLaunch AI - Premium Developer Dashboard">
+
+    <meta name="keywords" content="Developer Dashboard, HTML, CSS, JavaScript">
+
+    <meta name="author" content="Your Name">
+
+    <meta name="theme-color" content="#3b82f6">
+
+    <title>DevLaunch AI | Premium Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body id="app">
+
+<div class="container">
+
+    <!-- ========================= -->
+    <!-- Sidebar -->
+    <!-- ========================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h2>DevLaunch AI</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>Profile</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-folder-open"></i>
+
+                <span>Projects</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <span>Analytics</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-fire"></i>
+
+                <span>Coding Streak</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <span>Skills</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <span>Tasks</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-award"></i>
+
+                <span>Achievements</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>Settings</span>
+
+            </li>
+
+        </ul>
+
+        <div class="premium-box">
+
+            <h3>🚀 DevLaunch AI Pro</h3>
+
+            <p>
+
+                Unlock AI Career Roadmap, GitHub Insights,
+                Smart Analytics and Premium Features.
+
+            </p>
+
+            <button>
+
+                Upgrade Now
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ========================= -->
+    <!-- Main Content -->
+    <!-- ========================= -->
+
+    <main class="main-content">
+
+        <!-- ========================= -->
+        <!-- Navbar -->
+        <!-- ========================= -->
+
+        <header class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+
+                    id="searchInput"
+
+                    type="text"
+
+                    placeholder="Search Projects..."
+
+                    autocomplete="off">
+
+            </div>
+
+            <div class="top-actions">
+
+                <button
+
+                    id="themeToggle"
+
+                    aria-label="Toggle Theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <div
+
+                    class="notification"
+
+                    id="notificationBtn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>5</span>
+
+                </div>
+
+                <img
+
+                    src="https://i.pravatar.cc/150?img=12"
+
+                    id="profileAvatar"
+
+                    class="avatar"
+
+                    alt="Developer">
+
+            </div>
+
+        </header>
+
+        <!-- ========================= -->
+        <!-- Hero -->
+        <!-- ========================= -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h1>
+
+                    Welcome Back,
+
+                    <span>Developer 👋</span>
+
+                </h1>
+
+                <p>
+
+                    Build amazing projects, improve your skills,
+                    complete your roadmap and track your coding
+                    journey every day.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn">
+
+                        Create Project
+
+                    </button>
+
+                    <button class="secondary-btn">
+
+                        View Analytics
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="floating-card">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h3>Today's Goal</h3>
+
+                    <p>
+
+                        Write 200+ Lines of Clean Code
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- Stats -->
+        <!-- ========================= -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-folder-open"></i>
+
+                <h2
+
+                    class="counter"
+
+                    data-target="18">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Projects
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <h2
+
+                    class="counter"
+
+                    data-target="47">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Day Streak
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h2
+
+                    class="counter"
+
+                    data-target="15000">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Lines of Code
+
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h2
+
+                    class="counter"
+
+                    data-target="21">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Achievements
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- Dashboard Grid -->
+        <!-- ========================= -->
+
+        <section class="dashboard-grid">
+
+            <div class="left-panel">
+                <!-- ===================================== -->
+<!-- DEVELOPER PROFILE -->
+<!-- ===================================== -->
+
+<div class="profile-card">
+
+    <img
+        src="https://i.pravatar.cc/180?img=32"
+        id="developerImage"
+        alt="Developer">
+
+    <h2>Alex Johnson</h2>
+
+    <p>Full Stack Web Developer</p>
+
+    <div class="profile-stats">
+
+        <div>
+            <h3>52</h3>
+            <span>Repositories</span>
+        </div>
+
+        <div>
+            <h3>1.8K</h3>
+            <span>Followers</span>
+        </div>
+
+        <div>
+            <h3>318</h3>
+            <span>Following</span>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- SKILLS -->
+<!-- ===================================== -->
+
+<div class="skills-card">
+
+    <div class="section-title">
+
+        <h3>Skill Progress</h3>
+
+    </div>
+
+    <div class="skill">
+
+        <span>HTML</span>
+
+        <div class="progress">
+
+            <div class="progress-fill html">
+
+                95%
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>CSS</span>
+
+        <div class="progress">
+
+            <div class="progress-fill css">
+
+                90%
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>JavaScript</span>
+
+        <div class="progress">
+
+            <div class="progress-fill js">
+
+                88%
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>React</span>
+
+        <div class="progress">
+
+            <div class="progress-fill react">
+
+                75%
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>Node.js</span>
+
+        <div class="progress">
+
+            <div class="progress-fill node">
+
+                70%
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- AI SUGGESTION -->
+<!-- ===================================== -->
+
+<div class="ai-card">
+
+    <div class="section-title">
+
+        <h3>🤖 AI Career Suggestion</h3>
+
+    </div>
+
+    <p>
+
+        Based on your recent activity,
+        focus on <strong>React</strong>,
+        <strong>Node.js</strong> and
+        <strong>System Design</strong> to
+        become a Full Stack Developer.
+
+    </p>
+
+    <button id="roadmapBtn">
+
+        View Roadmap
+
+    </button>
+
+</div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- RIGHT PANEL -->
+<!-- ===================================== -->
+
+<div class="right-panel">
+
+<!-- ===================================== -->
+<!-- GITHUB ACTIVITY -->
+<!-- ===================================== -->
+
+<div class="github-card">
+
+    <div class="section-title">
+
+        <h3>GitHub Activity</h3>
+
+    </div>
+
+    <div class="github-grid">
+
+        <div></div><div></div><div></div><div></div>
+        <div class="active"></div><div></div>
+        <div></div><div class="active"></div>
+
+        <div></div><div class="active"></div>
+        <div></div><div></div>
+
+        <div class="active"></div><div></div>
+        <div></div><div></div>
+
+        <div class="active"></div><div></div>
+        <div></div><div class="active"></div>
+
+        <div></div><div></div>
+        <div class="active"></div><div></div>
+
+        <div></div><div class="active"></div>
+        <div></div><div></div>
+
+        <div class="active"></div><div></div>
+        <div></div><div class="active"></div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- RECENT PROJECTS -->
+<!-- ===================================== -->
+
+<div class="projects-card">
+
+    <div class="section-title">
+
+        <h3>Recent Projects</h3>
+
+    </div>
+
+    <div class="project">
+
+        <h4>DevLaunch AI Dashboard</h4>
+
+        <span>HTML • CSS • JavaScript</span>
+
+        <div class="project-progress">
+
+            <div class="project-fill p1"></div>
+
+        </div>
+
+        <small>92% Completed</small>
+
+    </div>
+
+    <div class="project">
+
+        <h4>Weather Dashboard</h4>
+
+        <span>JavaScript API</span>
+
+        <div class="project-progress">
+
+            <div class="project-fill p2"></div>
+
+        </div>
+
+        <small>80% Completed</small>
+
+    </div>
+
+    <div class="project">
+
+        <h4>Expense Tracker</h4>
+
+        <span>Local Storage</span>
+
+        <div class="project-progress">
+
+            <div class="project-fill p3"></div>
+
+        </div>
+
+        <small>65% Completed</small>
+
+    </div>
+
+</div>
+<!-- ===================================== -->
+<!-- TODO LIST -->
+<!-- ===================================== -->
+
+<div class="todo-card" id="todoCard">
+
+    <div class="section-title">
+
+        <h3>Today's Tasks</h3>
+
+    </div>
+
+    <div class="todo-item">
+
+        <input
+            class="todo-check"
+            type="checkbox"
+            checked>
+
+        <span>Complete DevLaunch AI UI</span>
+
+    </div>
+
+    <div class="todo-item">
+
+        <input
+            class="todo-check"
+            type="checkbox">
+
+        <span>Push Project to GitHub</span>
+
+    </div>
+
+    <div class="todo-item">
+
+        <input
+            class="todo-check"
+            type="checkbox">
+
+        <span>Solve 2 DSA Problems</span>
+
+    </div>
+
+    <div class="todo-item">
+
+        <input
+            class="todo-check"
+            type="checkbox">
+
+        <span>Read JavaScript ES6 Notes</span>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- LIVE CLOCK -->
+<!-- ===================================== -->
+
+<div class="clock-card">
+
+    <div class="section-title">
+
+        <h3>Current Time</h3>
+
+    </div>
+
+    <h1 id="clock">
+
+        00:00:00
+
+    </h1>
+
+</div>
+
+<!-- ===================================== -->
+<!-- WEATHER -->
+<!-- ===================================== -->
+
+<div class="weather-card">
+
+    <div class="section-title">
+
+        <h3>Weather</h3>
+
+    </div>
+
+    <i class="fa-solid fa-cloud-sun"></i>
+
+    <h2>29°C</h2>
+
+    <p>Kolkata, India</p>
+
+</div>
+
+<!-- ===================================== -->
+<!-- ACHIEVEMENTS -->
+<!-- ===================================== -->
+
+<div class="achievement-card">
+
+    <div class="section-title">
+
+        <h3>Achievements</h3>
+
+    </div>
+
+    <div class="badges">
+
+        <div class="badge">
+
+            🏆
+
+            <span>Top Coder</span>
+
+        </div>
+
+        <div class="badge">
+
+            🚀
+
+            <span>100 Days</span>
+
+        </div>
+
+        <div class="badge">
+
+            ⭐
+
+            <span>Expert</span>
+
+        </div>
+
+        <div class="badge">
+
+            💻
+
+            <span>Open Source</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- ANALYTICS -->
+<!-- ===================================== -->
+
+<div class="analytics-card">
+
+    <div class="section-title">
+
+        <h3>Weekly Analytics</h3>
+
+    </div>
+
+    <div class="chart">
+
+        <div class="bar" style="height:70%"></div>
+
+        <div class="bar" style="height:45%"></div>
+
+        <div class="bar" style="height:90%"></div>
+
+        <div class="bar" style="height:60%"></div>
+
+        <div class="bar" style="height:100%"></div>
+
+        <div class="bar" style="height:80%"></div>
+
+        <div class="bar" style="height:55%"></div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- FOOTER -->
+<!-- ===================================== -->
+
+<footer id="footer">
+
+    <p>
+
+        © 2026 DevLaunch AI
+
+        | Built with ❤️ using HTML, CSS & JavaScript
+
+    </p>
+
+</footer>
+
+</main>
+
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+
+</html>

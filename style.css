@@ -1,0 +1,1702 @@
+/* ==========================================
+   DEVLAUNCH AI
+   Premium Dashboard UI
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --bg:#0f172a;
+    --bg2:#111827;
+    --card:#1e293b;
+    --card2:#273549;
+
+    --primary:#3b82f6;
+    --secondary:#06b6d4;
+
+    --white:#ffffff;
+    --text:#cbd5e1;
+
+    --success:#22c55e;
+    --warning:#f59e0b;
+    --danger:#ef4444;
+
+    --radius:20px;
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+background:linear-gradient(135deg,#0f172a,#1e293b);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+/*========================*/
+
+.container{
+
+display:flex;
+
+min-height:100vh;
+
+}
+
+/*========================*/
+
+.sidebar{
+
+width:270px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(25px);
+
+border-right:1px solid rgba(255,255,255,.08);
+
+padding:30px 20px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:space-between;
+
+}
+
+/*========================*/
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin-bottom:40px;
+
+}
+
+.logo i{
+
+font-size:34px;
+
+color:var(--secondary);
+
+}
+
+.logo h2{
+
+font-size:26px;
+
+font-weight:700;
+
+}
+
+/*========================*/
+
+.menu{
+
+list-style:none;
+
+display:flex;
+
+flex-direction:column;
+
+gap:12px;
+
+}
+
+.menu li{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+padding:15px;
+
+border-radius:15px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.menu li:hover{
+
+background:#243447;
+
+transform:translateX(8px);
+
+}
+
+.menu li.active{
+
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+}
+
+.menu i{
+
+width:22px;
+
+font-size:18px;
+
+}
+
+/*========================*/
+
+.premium-box{
+
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+padding:25px;
+
+border-radius:20px;
+
+margin-top:40px;
+
+}
+
+.premium-box h3{
+
+margin-bottom:12px;
+
+}
+
+.premium-box p{
+
+font-size:14px;
+
+line-height:24px;
+
+margin-bottom:20px;
+
+}
+
+.premium-box button{
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-weight:600;
+
+background:white;
+
+color:#2563eb;
+
+}
+
+/*========================*/
+
+.main-content{
+
+flex:1;
+
+padding:30px;
+
+}
+
+/*========================*/
+
+.topbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:40px;
+
+}
+
+/*========================*/
+
+.search-box{
+
+width:420px;
+
+background:rgba(255,255,255,.05);
+
+padding:15px 20px;
+
+border-radius:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.search-box input{
+
+width:100%;
+
+background:none;
+
+border:none;
+
+outline:none;
+
+color:white;
+
+font-size:15px;
+
+}
+
+.search-box i{
+
+color:#94a3b8;
+
+}
+
+/*========================*/
+
+.top-actions{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+.top-actions button{
+
+width:48px;
+
+height:48px;
+
+border:none;
+
+border-radius:50%;
+
+background:#243447;
+
+color:white;
+
+cursor:pointer;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.top-actions button:hover{
+
+background:#3b82f6;
+
+}
+
+.notification{
+
+position:relative;
+
+font-size:22px;
+
+cursor:pointer;
+
+}
+
+.notification span{
+
+position:absolute;
+
+top:-8px;
+
+right:-10px;
+
+background:red;
+
+width:18px;
+
+height:18px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:11px;
+
+border-radius:50%;
+
+}
+
+.avatar{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+border:3px solid var(--secondary);
+
+object-fit:cover;
+
+}
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:40px;
+
+padding:35px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(20px);
+
+border-radius:25px;
+
+margin-bottom:30px;
+
+}
+
+.hero-text{
+
+flex:1;
+
+}
+
+.hero-text h1{
+
+font-size:42px;
+font-weight:700;
+line-height:55px;
+
+}
+
+.hero-text h1 span{
+
+color:var(--secondary);
+
+}
+
+.hero-text p{
+
+margin-top:15px;
+
+font-size:16px;
+
+color:var(--text);
+
+line-height:28px;
+
+max-width:650px;
+
+}
+
+.hero-buttons{
+
+margin-top:30px;
+
+display:flex;
+
+gap:20px;
+
+}
+
+.primary-btn{
+
+padding:14px 28px;
+
+background:linear-gradient(135deg,#3b82f6,#06b6d4);
+
+border:none;
+
+border-radius:12px;
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 30px rgba(59,130,246,.35);
+
+}
+
+.secondary-btn{
+
+padding:14px 28px;
+
+background:transparent;
+
+border:2px solid rgba(255,255,255,.15);
+
+border-radius:12px;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.secondary-btn:hover{
+
+background:rgba(255,255,255,.08);
+
+}
+
+.hero-image{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.floating-card{
+
+width:240px;
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+.floating-card i{
+
+font-size:45px;
+
+margin-bottom:15px;
+
+}
+
+.floating-card h3{
+
+margin-bottom:10px;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ==========================================
+   STATS CARD
+========================================== */
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.stat-card{
+
+background:rgba(255,255,255,.05);
+
+padding:28px;
+
+border-radius:22px;
+
+backdrop-filter:blur(20px);
+
+transition:.35s;
+
+text-align:center;
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+.stat-card i{
+
+font-size:34px;
+
+margin-bottom:18px;
+
+color:var(--secondary);
+
+}
+
+.stat-card h2{
+
+font-size:34px;
+
+margin-bottom:10px;
+
+}
+
+.stat-card p{
+
+color:var(--text);
+
+}
+
+/* ==========================================
+   DASHBOARD GRID
+========================================== */
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:340px 1fr;
+
+gap:30px;
+
+align-items:start;
+
+}
+
+/* ==========================================
+   LEFT PANEL
+========================================== */
+
+.left-panel{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+/* ==========================================
+   PROFILE CARD
+========================================== */
+
+.profile-card{
+
+background:rgba(255,255,255,.05);
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+backdrop-filter:blur(20px);
+
+}
+
+.profile-card img{
+
+width:120px;
+
+height:120px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:4px solid var(--secondary);
+
+margin-bottom:18px;
+
+}
+
+.profile-card h2{
+
+font-size:24px;
+
+margin-bottom:6px;
+
+}
+
+.profile-card p{
+
+color:var(--text);
+
+margin-bottom:25px;
+
+}
+
+.profile-stats{
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+.profile-stats div{
+
+text-align:center;
+
+}
+
+.profile-stats h3{
+
+font-size:22px;
+
+margin-bottom:5px;
+
+}
+
+.profile-stats span{
+
+font-size:13px;
+
+color:var(--text);
+
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.section-title{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.section-title h3{
+
+font-size:20px;
+
+font-weight:600;
+
+}
+
+/* ==========================================
+   SKILLS CARD
+========================================== */
+
+.skills-card{
+
+background:rgba(255,255,255,.05);
+
+padding:28px;
+
+border-radius:25px;
+
+backdrop-filter:blur(20px);
+
+}
+
+.skill{
+
+margin-bottom:20px;
+
+}
+
+.skill span{
+
+display:block;
+
+margin-bottom:8px;
+
+font-size:15px;
+
+}
+
+.progress{
+
+width:100%;
+
+height:10px;
+
+background:#243447;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.progress-fill{
+
+height:100%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:flex-end;
+
+padding-right:8px;
+
+font-size:10px;
+
+font-weight:600;
+
+color:white;
+
+border-radius:20px;
+
+}
+
+.html{
+
+width:95%;
+
+background:#f97316;
+
+}
+
+.css{
+
+width:90%;
+
+background:#3b82f6;
+
+}
+
+.js{
+
+width:88%;
+
+background:#facc15;
+
+color:#111;
+
+}
+
+.react{
+
+width:75%;
+
+background:#06b6d4;
+
+}
+
+.node{
+
+width:70%;
+
+background:#22c55e;
+
+}
+/* ==========================================
+   AI SUGGESTION CARD
+========================================== */
+
+.ai-card{
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(20px);
+
+    padding:28px;
+
+    border-radius:25px;
+
+    transition:.35s;
+
+}
+
+.ai-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.ai-card p{
+
+    color:var(--text);
+
+    line-height:28px;
+
+    margin:20px 0;
+
+}
+
+.ai-card button{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#3b82f6,#06b6d4);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   RIGHT PANEL
+========================================== */
+
+.right-panel{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* ==========================================
+   GITHUB CARD
+========================================== */
+
+.github-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    padding:28px;
+
+    border-radius:25px;
+
+}
+
+.github-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(8,1fr);
+
+    gap:8px;
+
+    margin-top:20px;
+
+}
+
+.github-grid div{
+
+    width:28px;
+
+    height:28px;
+
+    border-radius:6px;
+
+    background:#243447;
+
+}
+
+.github-grid .active{
+
+    background:#22c55e;
+
+}
+
+/* ==========================================
+   RECENT PROJECTS
+========================================== */
+
+.projects-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    padding:28px;
+
+    border-radius:25px;
+
+}
+
+.project{
+
+    margin-bottom:25px;
+
+}
+
+.project:last-child{
+
+    margin-bottom:0;
+
+}
+
+.project h4{
+
+    margin-bottom:6px;
+
+}
+
+.project span{
+
+    color:var(--text);
+
+    font-size:14px;
+
+}
+
+.project-progress{
+
+    width:100%;
+
+    height:10px;
+
+    background:#243447;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin:15px 0;
+
+}
+
+.project-fill{
+
+    height:100%;
+
+    border-radius:20px;
+
+}
+
+.p1{
+
+    width:92%;
+
+    background:#22c55e;
+
+}
+
+.p2{
+
+    width:80%;
+
+    background:#3b82f6;
+
+}
+
+.p3{
+
+    width:65%;
+
+    background:#f59e0b;
+
+}
+
+/* ==========================================
+   TODO CARD
+========================================== */
+
+.todo-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    padding:28px;
+
+    border-radius:25px;
+
+}
+
+.todo-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:14px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.todo-item:last-child{
+
+    border:none;
+
+}
+
+.todo-item input{
+
+    width:18px;
+
+    height:18px;
+
+    cursor:pointer;
+
+}
+
+.todo-item span{
+
+    color:var(--text);
+
+}
+
+/* ==========================================
+   CLOCK CARD
+========================================== */
+
+.clock-card{
+
+    background:linear-gradient(135deg,#3b82f6,#06b6d4);
+
+    padding:28px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+}
+
+#clock{
+
+    margin-top:20px;
+
+    font-size:42px;
+
+    letter-spacing:3px;
+
+}
+
+/* ==========================================
+   WEATHER CARD
+========================================== */
+
+.weather-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    padding:28px;
+
+    text-align:center;
+
+}
+
+.weather-card i{
+
+    font-size:55px;
+
+    margin:20px 0;
+
+    color:#facc15;
+
+}
+
+.weather-card h2{
+
+    font-size:40px;
+
+}
+
+.weather-card p{
+
+    color:var(--text);
+
+    margin-top:10px;
+
+}
+
+/* ==========================================
+   ACHIEVEMENTS
+========================================== */
+
+.achievement-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    padding:28px;
+
+}
+
+.badges{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.badge{
+
+    background:#243447;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    text-align:center;
+
+    font-size:30px;
+
+    transition:.3s;
+
+}
+
+.badge:hover{
+
+    transform:scale(1.05);
+
+}
+
+.badge span{
+
+    display:block;
+
+    margin-top:10px;
+
+    font-size:14px;
+
+    color:var(--text);
+
+}
+
+/* ==========================================
+   ANALYTICS
+========================================== */
+
+.analytics-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    padding:28px;
+
+}
+
+.chart{
+
+    margin-top:30px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    height:220px;
+
+}
+
+.bar{
+
+    width:45px;
+
+    border-radius:12px 12px 0 0;
+
+    background:linear-gradient(180deg,#06b6d4,#3b82f6);
+
+    transition:.4s;
+
+}
+
+.bar:hover{
+
+    transform:scaleY(1.08);
+
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+margin-top:40px;
+
+padding:25px;
+
+text-align:center;
+
+color:var(--text);
+
+font-size:14px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(180deg,#3b82f6,#06b6d4);
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#2563eb;
+
+}
+
+/* ==========================================
+   GLOBAL HOVER EFFECT
+========================================== */
+
+.profile-card,
+.skills-card,
+.ai-card,
+.github-card,
+.projects-card,
+.todo-card,
+.weather-card,
+.analytics-card,
+.achievement-card{
+
+transition:all .35s ease;
+
+}
+
+.profile-card:hover,
+.skills-card:hover,
+.ai-card:hover,
+.github-card:hover,
+.projects-card:hover,
+.todo-card:hover,
+.weather-card:hover,
+.analytics-card:hover,
+.achievement-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================
+   BUTTON EFFECT
+========================================== */
+
+button{
+
+transition:.35s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+button:active{
+
+transform:scale(.96);
+
+}
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero,
+.stat-card,
+.profile-card,
+.skills-card,
+.ai-card,
+.github-card,
+.projects-card,
+.todo-card,
+.clock-card,
+.weather-card,
+.analytics-card,
+.achievement-card{
+
+animation:fadeUp .8s ease forwards;
+
+}
+
+/* ==========================================
+   LIGHT MODE
+========================================== */
+
+body.light{
+
+background:#f5f7fb;
+
+color:#111827;
+
+}
+
+body.light .sidebar{
+
+background:white;
+
+border-right:1px solid #ddd;
+
+}
+
+body.light .main-content{
+
+color:#111827;
+
+}
+
+body.light .hero,
+body.light .stat-card,
+body.light .profile-card,
+body.light .skills-card,
+body.light .ai-card,
+body.light .github-card,
+body.light .projects-card,
+body.light .todo-card,
+body.light .weather-card,
+body.light .analytics-card,
+body.light .achievement-card{
+
+background:white;
+
+color:#111827;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+body.light .search-box{
+
+background:#eef2ff;
+
+}
+
+body.light .search-box input{
+
+color:#111827;
+
+}
+
+body.light .menu li:hover{
+
+background:#e2e8f0;
+
+}
+
+body.light .project span,
+body.light .skill span,
+body.light p,
+body.light small{
+
+color:#64748b;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.dashboard-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:900px){
+
+.sidebar{
+
+width:90px;
+
+padding:20px 10px;
+
+}
+
+.logo h2{
+
+display:none;
+
+}
+
+.menu span{
+
+display:none;
+
+}
+
+.premium-box{
+
+display:none;
+
+}
+
+.main-content{
+
+padding:20px;
+
+}
+
+.search-box{
+
+width:250px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.topbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+.profile-stats{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.badges{
+
+grid-template-columns:1fr;
+
+}
+
+.chart{
+
+height:180px;
+
+}
+
+.bar{
+
+width:30px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.sidebar{
+
+display:none;
+
+}
+
+.container{
+
+display:block;
+
+}
+
+.main-content{
+
+padding:15px;
+
+}
+
+.hero-text h1{
+
+font-size:30px;
+
+line-height:42px;
+
+}
+
+.hero-text p{
+
+font-size:14px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+width:100%;
+
+}
+
+.avatar{
+
+width:45px;
+
+height:45px;
+
+}
+
+#clock{
+
+font-size:28px;
+
+}
+
+.weather-card h2{
+
+font-size:28px;
+
+}
+
+}
